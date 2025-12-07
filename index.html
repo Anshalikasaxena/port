@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anshalika Saxena - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .grid-pattern {
+      background-image: 
+        radial-gradient(circle, rgba(0,0,0,0.05) 2px, transparent 2px),
+        linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,0.02) 1px, transparent 1px);
+      background-size: 60px 60px, 60px 60px, 60px 60px;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gray-50">
+  
+  <div class="fixed inset-0 z-0 grid-pattern opacity-50"></div>
+
+  <div class="relative z-10">
+    
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-sm fixed w-full z-20">
+      <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#about">
+          <img
+            src="https://media.licdn.com/dms/image/v2/D4D03AQGfyoH2HOg5hA/profile-displayphoto-shrink_800_800/B4DZSXOwndGkAc-/0/1737704017337?e=1765411200&v=beta&t=9anqv1uzbIv8SRk_yOCKh8tJx_022Rg7jaeEAu5hXEE"
+            alt="Logo"
+            class="w-10 h-10 rounded-full object-cover shadow"
+          />
+        </a>
+
+        <div class="hidden md:flex gap-8 text-sm">
+          <a href="#about" class="text-gray-600 hover:text-gray-900 transition">About</a>
+          <a href="#projects" class="text-gray-600 hover:text-gray-900 transition">Projects</a>
+          <a href="#skills" class="text-gray-600 hover:text-gray-900 transition">Skills</a>
+          <a href="#contact" class="text-gray-600 hover:text-gray-900 transition">Contact</a>
+        </div>
+
+        <button class="md:hidden" id="menuToggle">
+          <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg id="closeIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+        <div class="flex flex-col px-6 py-3">
+          <a href="#about" class="py-2 text-gray-600">About</a>
+          <a href="#projects" class="py-2 text-gray-600">Projects</a>
+          <a href="#skills" class="py-2 text-gray-600">Skills</a>
+          <a href="#contact" class="py-2 text-gray-600">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-40 pb-24 px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <a href="#about">
+            <img
+              src="https://media.licdn.com/dms/image/v2/D4D03AQGfyoH2HOg5hA/profile-displayphoto-shrink_800_800/B4DZSXOwndGkAc-/0/1737704017337?e=1765411200&v=beta&t=9anqv1uzbIv8SRk_yOCKh8tJx_022Rg7jaeEAu5hXEE"
+              alt="Profile"
+              class="w-40 h-40 rounded-full object-cover shadow-xl"
+            />
+          </a>
+
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-3">
+              Anshalika Saxena
+            </h2>
+            <p class="text-lg text-gray-600 mb-2">
+              Data Analyst | Network Systems Analyst
+            </p>
+            <p class="text-sm text-gray-500 mb-6">
+              MCA Student at K.R. Mangalam University (2022-2027)
+            </p>
+
+            <div class="flex flex-col gap-2 mb-6 text-sm text-gray-600">
+              <div class="flex items-center gap-2 justify-center md:justify-start">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                <span>Gwalior, India</span>
+              </div>
+              <div class="flex items-center gap-2 justify-center md:justify-start">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+                <a href="mailto:anshalika.saxena@example.com" class="hover:text-gray-900">
+                  anshalika.saxena@example.com
+                </a>
+              </div>
+              <div class="flex items-center gap-2 justify-center md:justify-start">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                </svg>
+                <span>+91 XXXXX XXXXX</span>
+              </div>
+            </div>
+
+            <div class="flex justify-center md:justify-start gap-3">
+              <a href="https://github.com" class="p-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+              </a>
+
+              <a href="https://www.linkedin.com/in/anshalika-saxena-69293a273/" class="p-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+              </a>
+
+              <a
+                href="https://drive.google.com/file/d/1rUVAgiXblNmXt1i7jvsgx2jUQHveZtL1/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition flex items-center gap-2 text-sm"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                </svg>
+                Resume
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white px-6">
+      <div class="max-w-3xl mx-auto">
+        <h3 class="text-3xl font-bold text-gray-900 mb-6">About Me</h3>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          I am a student at K.R. Mangalam University pursuing MCA with a strong foundation in data analysis, network systems, and programming.
+        </p>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          As a highly skilled and dynamic Network Systems Analyst, I bring expertise in system administration, network optimization, and data-driven decision making.
+        </p>
+        <p class="text-gray-700 leading-relaxed">
+          I am resourceful and committed to advancing my knowledge in technology while contributing to innovative projects and solutions.
+        </p>
+
+        <div class="mt-8">
+          <h4 class="text-lg font-semibold text-gray-900 mb-3">Interests</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 bg-gray-100 text-gray-800 rounded-lg text-sm">Singing</span>
+            <span class="px-4 py-2 bg-gray-100 text-gray-800 rounded-lg text-sm">Dancing</span>
+            <span class="px-4 py-2 bg-gray-100 text-gray-800 rounded-lg text-sm">Reading</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-20 bg-white px-6">
+      <div class="max-w-5xl mx-auto">
+        <h3 class="text-3xl font-bold text-gray-900 mb-12">Projects</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          
+          <div class="border border-gray-200 rounded-lg p-6 hover:shadow-lg transition bg-white">
+            <h4 class="text-xl font-semibold mb-3 text-gray-900">Data Analysis Dashboard</h4>
+            <p class="text-gray-600 text-sm mb-4">Interactive dashboard for data visualization and analysis using Excel and statistical methods</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">MS Excel</span>
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">Data Visualization</span>
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">Statistics</span>
+            </div>
+            <a href="#" class="text-gray-900 hover:text-gray-700 flex items-center gap-1 text-sm font-medium">
+              View Project
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="border border-gray-200 rounded-lg p-6 hover:shadow-lg transition bg-white">
+            <h4 class="text-xl font-semibold mb-3 text-gray-900">Network Management System</h4>
+            <p class="text-gray-600 text-sm mb-4">System administration and network optimization project</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">Network Systems</span>
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">Server Management</span>
+            </div>
+            <a href="#" class="text-gray-900 hover:text-gray-700 flex items-center gap-1 text-sm font-medium">
+              View Project
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="border border-gray-200 rounded-lg p-6 hover:shadow-lg transition bg-white">
+            <h4 class="text-xl font-semibold mb-3 text-gray-900">C Programming Projects</h4>
+            <p class="text-gray-600 text-sm mb-4">Collection of programming solutions and algorithms</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">C Language</span>
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">Algorithms</span>
+              <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded">Problem Solving</span>
+            </div>
+            <a href="#" class="text-gray-900 hover:text-gray-700 flex items-center gap-1 text-sm font-medium">
+              View Project
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-20 px-6">
+      <div class="max-w-3xl mx-auto">
+        <h3 class="text-3xl font-bold text-gray-900 mb-12">Skills</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">C Language</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">MS Excel</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">Data Analysis</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">Network Systems</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">Server Management</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">System Administration</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">Hindi</span>
+          </div>
+          <div class="px-4 py-3 bg-white border border-gray-200 rounded-lg text-center hover:border-gray-900 transition">
+            <span class="text-sm font-medium text-gray-900">English</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 bg-white px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h3 class="text-3xl font-bold text-gray-900 mb-6">Get In Touch</h3>
+        <p class="text-gray-700 mb-8">
+          I'm always open to discussing new projects, opportunities, and collaborations.
+        </p>
+        <a
+          href="https://api.whatsapp.com/send/?phone=%2B918959824311&text&type=phone_number&app_absent=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-block px-8 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition"
+        >
+          Contact Me
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-6 px-6">
+      <div class="max-w-5xl mx-auto text-center text-sm">
+        <p>&copy; 2024 Anshalika Saxena. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIcon = document.getElementById('menuIcon');
+    const closeIcon = document.getElementById('closeIcon');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking on links
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      });
+    });
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
